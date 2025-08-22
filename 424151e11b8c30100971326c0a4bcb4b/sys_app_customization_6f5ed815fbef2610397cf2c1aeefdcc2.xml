@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app_customization">
+    <sys_app_customization action="INSERT_OR_UPDATE">
+        <sys_created_by>saiyes</sys_created_by>
+        <sys_created_on>2025-08-22 19:54:50</sys_created_on>
+        <sys_id>6f5ed815fbef2610397cf2c1aeefdcc2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>saiyes</sys_updated_by>
+        <sys_updated_on>2025-08-22 19:54:50</sys_updated_on>
+        <vendor_app display_value="HR taxonomy">424151e11b8c30100971326c0a4bcb4b</vendor_app>
+        <vendor_app_version>1.2.1</vendor_app_version>
+        <version>1.0.0</version>
+        <war_version>glide-yokohama-12-18-2024__patch4a-06-26-2025_07-15-2025_1916.zip</war_version>
+    </sys_app_customization>
+</record_update>

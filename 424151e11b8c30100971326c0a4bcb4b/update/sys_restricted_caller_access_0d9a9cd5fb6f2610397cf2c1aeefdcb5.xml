@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access">
+    <sys_restricted_caller_access action="INSERT_OR_UPDATE">
+        <description/>
+        <operation>read</operation>
+        <rca_type>real_rca</rca_type>
+        <source>f8168600eb3311001c13abf11206fe55</source>
+        <source_scope display_value="Global">global</source_scope>
+        <source_table>sys_script_include</source_table>
+        <source_type>2</source_type>
+        <status>0</status>
+        <sys_class_name>sys_restricted_caller_access</sys_class_name>
+        <sys_created_by>saiyes</sys_created_by>
+        <sys_created_on>2025-08-22 19:38:17</sys_created_on>
+        <sys_customer_update>false</sys_customer_update>
+        <sys_id>0d9a9cd5fb6f2610397cf2c1aeefdcb5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>global</sys_name>
+        <sys_package display_value="HR taxonomy" source="sn_hr_emp_taxonomy">424151e11b8c30100971326c0a4bcb4b</sys_package>
+        <sys_policy/>
+        <sys_replace_on_upgrade>false</sys_replace_on_upgrade>
+        <sys_scope display_value="HR taxonomy">424151e11b8c30100971326c0a4bcb4b</sys_scope>
+        <sys_update_name>sys_restricted_caller_access_0d9a9cd5fb6f2610397cf2c1aeefdcb5</sys_update_name>
+        <sys_updated_by>saiyes</sys_updated_by>
+        <sys_updated_on>2025-08-22 19:38:17</sys_updated_on>
+        <target/>
+        <target_scope display_value="HR taxonomy">424151e11b8c30100971326c0a4bcb4b</target_scope>
+        <target_table>sys_scope</target_table>
+        <target_type>3</target_type>
+    </sys_restricted_caller_access>
+    <sys_claim action="INSERT_OR_UPDATE">
+        <claim_owner_scope display_value="HR taxonomy">424151e11b8c30100971326c0a4bcb4b</claim_owner_scope>
+        <claim_timestamp>198d35923450000001</claim_timestamp>
+        <metadata_update_name>sys_restricted_caller_access_0d9a9cd5fb6f2610397cf2c1aeefdcb5</metadata_update_name>
+        <previous_claim_app_version>1.2.1</previous_claim_app_version>
+        <previous_claim_name>HR taxonomy</previous_claim_name>
+        <previous_claim_scope>424151e11b8c30100971326c0a4bcb4b</previous_claim_scope>
+        <sys_created_by>saiyes</sys_created_by>
+        <sys_created_on>2025-08-22 19:54:51</sys_created_on>
+        <sys_id>375ed815fbef2610397cf2c1aeefdcc4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>saiyes</sys_updated_by>
+        <sys_updated_on>2025-08-22 19:54:51</sys_updated_on>
+    </sys_claim>
+</record_update>
